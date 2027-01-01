@@ -1,6 +1,6 @@
-# 1X22 Attendance Register
+# 1X21-1X24 Attendance Register
 
-An attendance tracker for Thapar group 1X22, Even Sem 2026-27.
+An attendance tracker for Thapar group 1X21-1X24, Even Sem 2026-27.
 
 **Live app:** https://devangsingla.github.io/attendance/
 
