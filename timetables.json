@@ -1,0 +1,714 @@
+{
+  "1X21": [
+    {
+      "day": "Mon",
+      "time": "09:40",
+      "code": "UAI201",
+      "type": "P",
+      "periods": 2,
+      "room": "PL4(L011)"
+    },
+    {
+      "day": "Mon",
+      "time": "13:50",
+      "code": "UES101",
+      "type": "T",
+      "periods": 2,
+      "room": "F312"
+    },
+    {
+      "day": "Mon",
+      "time": "15:30",
+      "code": "UPH013",
+      "type": "P",
+      "periods": 2,
+      "room": "G312"
+    },
+    {
+      "day": "Tue",
+      "time": "09:40",
+      "code": "UPH013",
+      "type": "L",
+      "periods": 1,
+      "room": "T106"
+    },
+    {
+      "day": "Tue",
+      "time": "10:30",
+      "code": "UES101",
+      "type": "L",
+      "periods": 1,
+      "room": "T106"
+    },
+    {
+      "day": "Tue",
+      "time": "11:20",
+      "code": "UMA023",
+      "type": "L",
+      "periods": 1,
+      "room": "T106"
+    },
+    {
+      "day": "Tue",
+      "time": "12:10",
+      "code": "UES102",
+      "type": "L",
+      "periods": 1,
+      "room": "T106"
+    },
+    {
+      "day": "Wed",
+      "time": "08:00",
+      "code": "UPH013",
+      "type": "T",
+      "periods": 1,
+      "room": "E312"
+    },
+    {
+      "day": "Wed",
+      "time": "08:50",
+      "code": "UMA023",
+      "type": "T",
+      "periods": 1,
+      "room": "E312"
+    },
+    {
+      "day": "Wed",
+      "time": "13:00",
+      "code": "UHU003",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Wed",
+      "time": "13:50",
+      "code": "UMA023",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Wed",
+      "time": "14:40",
+      "code": "UES101",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Thu",
+      "time": "08:00",
+      "code": "UAI201",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Thu",
+      "time": "08:50",
+      "code": "UPH013",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Thu",
+      "time": "09:40",
+      "code": "UES102",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Thu",
+      "time": "10:30",
+      "code": "UHU003",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Thu",
+      "time": "11:20",
+      "code": "UES101",
+      "type": "P",
+      "periods": 2,
+      "room": "CED CAD(CD119)"
+    },
+    {
+      "day": "Thu",
+      "time": "13:50",
+      "code": "UHU003",
+      "type": "P",
+      "periods": 2,
+      "room": "C309"
+    },
+    {
+      "day": "Thu",
+      "time": "15:30",
+      "code": "UES012",
+      "type": "P",
+      "periods": 2,
+      "room": "W/SHOP"
+    },
+    {
+      "day": "Fri",
+      "time": "13:00",
+      "code": "UPH013",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Fri",
+      "time": "13:50",
+      "code": "UMA023",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Fri",
+      "time": "14:40",
+      "code": "UAI201",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    }
+  ],
+  "1X22": [
+    {
+      "day": "Mon",
+      "time": "11:20",
+      "code": "UAI201",
+      "type": "P",
+      "periods": 2,
+      "room": "PL3(L010)"
+    },
+    {
+      "day": "Tue",
+      "time": "08:00",
+      "code": "UES101",
+      "type": "T",
+      "periods": 2,
+      "room": "F312"
+    },
+    {
+      "day": "Tue",
+      "time": "09:40",
+      "code": "UPH013",
+      "type": "L",
+      "periods": 1,
+      "room": "T106"
+    },
+    {
+      "day": "Tue",
+      "time": "10:30",
+      "code": "UES101",
+      "type": "L",
+      "periods": 1,
+      "room": "T106"
+    },
+    {
+      "day": "Tue",
+      "time": "11:20",
+      "code": "UMA023",
+      "type": "L",
+      "periods": 1,
+      "room": "T106"
+    },
+    {
+      "day": "Tue",
+      "time": "12:10",
+      "code": "UES102",
+      "type": "L",
+      "periods": 1,
+      "room": "T106"
+    },
+    {
+      "day": "Tue",
+      "time": "13:50",
+      "code": "UPH013",
+      "type": "P",
+      "periods": 2,
+      "room": "G325"
+    },
+    {
+      "day": "Wed",
+      "time": "08:00",
+      "code": "UES101",
+      "type": "P",
+      "periods": 2,
+      "room": "CED CAD(CD119)"
+    },
+    {
+      "day": "Wed",
+      "time": "09:40",
+      "code": "UPH013",
+      "type": "T",
+      "periods": 1,
+      "room": "E312"
+    },
+    {
+      "day": "Wed",
+      "time": "10:30",
+      "code": "UMA023",
+      "type": "T",
+      "periods": 1,
+      "room": "E312"
+    },
+    {
+      "day": "Wed",
+      "time": "13:00",
+      "code": "UHU003",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Wed",
+      "time": "13:50",
+      "code": "UMA023",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Wed",
+      "time": "14:40",
+      "code": "UES101",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Thu",
+      "time": "08:00",
+      "code": "UAI201",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Thu",
+      "time": "08:50",
+      "code": "UPH013",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Thu",
+      "time": "09:40",
+      "code": "UES102",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Thu",
+      "time": "10:30",
+      "code": "UHU003",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Thu",
+      "time": "13:00",
+      "code": "UHU003",
+      "type": "P",
+      "periods": 2,
+      "room": "B109"
+    },
+    {
+      "day": "Thu",
+      "time": "15:30",
+      "code": "UES012",
+      "type": "P",
+      "periods": 2,
+      "room": "W/SHOP"
+    },
+    {
+      "day": "Fri",
+      "time": "13:00",
+      "code": "UPH013",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Fri",
+      "time": "13:50",
+      "code": "UMA023",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Fri",
+      "time": "14:40",
+      "code": "UAI201",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    }
+  ],
+  "1X23": [
+    {
+      "day": "Tue",
+      "time": "08:00",
+      "code": "UES101",
+      "type": "P",
+      "periods": 2,
+      "room": "CED CAD(CD119)"
+    },
+    {
+      "day": "Tue",
+      "time": "09:40",
+      "code": "UPH013",
+      "type": "L",
+      "periods": 1,
+      "room": "T106"
+    },
+    {
+      "day": "Tue",
+      "time": "10:30",
+      "code": "UES101",
+      "type": "L",
+      "periods": 1,
+      "room": "T106"
+    },
+    {
+      "day": "Tue",
+      "time": "11:20",
+      "code": "UMA023",
+      "type": "L",
+      "periods": 1,
+      "room": "T106"
+    },
+    {
+      "day": "Tue",
+      "time": "12:10",
+      "code": "UES102",
+      "type": "L",
+      "periods": 1,
+      "room": "T106"
+    },
+    {
+      "day": "Tue",
+      "time": "13:50",
+      "code": "UES101",
+      "type": "T",
+      "periods": 2,
+      "room": "F312"
+    },
+    {
+      "day": "Wed",
+      "time": "13:00",
+      "code": "UHU003",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Wed",
+      "time": "13:50",
+      "code": "UMA023",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Wed",
+      "time": "14:40",
+      "code": "UES101",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Thu",
+      "time": "08:00",
+      "code": "UAI201",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Thu",
+      "time": "08:50",
+      "code": "UPH013",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Thu",
+      "time": "09:40",
+      "code": "UES102",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Thu",
+      "time": "10:30",
+      "code": "UHU003",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Thu",
+      "time": "11:20",
+      "code": "UPH013",
+      "type": "P",
+      "periods": 2,
+      "room": "G325"
+    },
+    {
+      "day": "Thu",
+      "time": "13:50",
+      "code": "UAI201",
+      "type": "P",
+      "periods": 2,
+      "room": "PL-4(L011)"
+    },
+    {
+      "day": "Thu",
+      "time": "15:30",
+      "code": "UES012",
+      "type": "P",
+      "periods": 2,
+      "room": "W/SHOP"
+    },
+    {
+      "day": "Fri",
+      "time": "08:00",
+      "code": "UPH013",
+      "type": "T",
+      "periods": 1,
+      "room": "E310"
+    },
+    {
+      "day": "Fri",
+      "time": "08:50",
+      "code": "UMA023",
+      "type": "T",
+      "periods": 1,
+      "room": "E310"
+    },
+    {
+      "day": "Fri",
+      "time": "13:00",
+      "code": "UPH013",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Fri",
+      "time": "13:50",
+      "code": "UMA023",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Fri",
+      "time": "14:40",
+      "code": "UAI201",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Fri",
+      "time": "15:30",
+      "code": "UHU003",
+      "type": "P",
+      "periods": 2,
+      "room": "C309"
+    }
+  ],
+  "1X24": [
+    {
+      "day": "Mon",
+      "time": "09:40",
+      "code": "UES101",
+      "type": "T",
+      "periods": 2,
+      "room": "F313"
+    },
+    {
+      "day": "Mon",
+      "time": "11:20",
+      "code": "UPH013",
+      "type": "P",
+      "periods": 2,
+      "room": "G312"
+    },
+    {
+      "day": "Tue",
+      "time": "09:40",
+      "code": "UPH013",
+      "type": "L",
+      "periods": 1,
+      "room": "T106"
+    },
+    {
+      "day": "Tue",
+      "time": "10:30",
+      "code": "UES101",
+      "type": "L",
+      "periods": 1,
+      "room": "T106"
+    },
+    {
+      "day": "Tue",
+      "time": "11:20",
+      "code": "UMA023",
+      "type": "L",
+      "periods": 1,
+      "room": "T106"
+    },
+    {
+      "day": "Tue",
+      "time": "12:10",
+      "code": "UES102",
+      "type": "L",
+      "periods": 1,
+      "room": "T106"
+    },
+    {
+      "day": "Tue",
+      "time": "13:50",
+      "code": "UHU003",
+      "type": "P",
+      "periods": 2,
+      "room": "C309"
+    },
+    {
+      "day": "Wed",
+      "time": "13:00",
+      "code": "UHU003",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Wed",
+      "time": "13:50",
+      "code": "UMA023",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Wed",
+      "time": "14:40",
+      "code": "UES101",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Thu",
+      "time": "08:00",
+      "code": "UAI201",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Thu",
+      "time": "08:50",
+      "code": "UPH013",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Thu",
+      "time": "09:40",
+      "code": "UES102",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Thu",
+      "time": "10:30",
+      "code": "UHU003",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Thu",
+      "time": "11:20",
+      "code": "UMA023",
+      "type": "T",
+      "periods": 1,
+      "room": "E312"
+    },
+    {
+      "day": "Thu",
+      "time": "12:10",
+      "code": "UPH013",
+      "type": "T",
+      "periods": 1,
+      "room": "E312"
+    },
+    {
+      "day": "Thu",
+      "time": "15:30",
+      "code": "UES012",
+      "type": "P",
+      "periods": 2,
+      "room": "W/SHOP"
+    },
+    {
+      "day": "Fri",
+      "time": "09:40",
+      "code": "UAI201",
+      "type": "P",
+      "periods": 2,
+      "room": "PL4(L011)"
+    },
+    {
+      "day": "Fri",
+      "time": "13:00",
+      "code": "UPH013",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Fri",
+      "time": "13:50",
+      "code": "UMA023",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Fri",
+      "time": "14:40",
+      "code": "UAI201",
+      "type": "L",
+      "periods": 1,
+      "room": "T105"
+    },
+    {
+      "day": "Fri",
+      "time": "15:30",
+      "code": "UES101",
+      "type": "P",
+      "periods": 2,
+      "room": "CED CAD(CD119)"
+    }
+  ]
+}
