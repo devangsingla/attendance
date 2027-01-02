@@ -8,8 +8,14 @@
 <h1>Attendance, Even Sem 2026–27</h1>
 <p class="row"><label>Batch <select id="batch"><option value="">Choose your batch</option></select></label></p>
 <div id="app" hidden>
+<div id="warn" class="item" hidden><b id="warnText"></b><span class="dim">Unmarked classes aren’t counted, so “You can still miss” may be too high.</span><div class="row"><button id="jump">Go to the first one</button></div></div>
 <div class="row"><button id="prev" aria-label="Previous class day">‹</button><input type="date" id="date" min="2027-01-04" max="2027-05-07"><button id="next" aria-label="Next class day">›</button><button id="today">Today</button></div>
 <p id="note" class="dim"></p><div id="day"></div>
+<details><summary>Add a one-off or makeup class on this date</summary>
+<div class="row" style="margin-top:8px"><input id="xn" list="names" placeholder="Subject"><datalist id="names"></datalist><select id="xk"><option>Lecture</option><option>Tutorial</option><option>Lab</option></select><input id="xt" type="time" value="09:40" aria-label="Start time"><input id="xp" type="number" min="1" max="4" value="1" aria-label="Periods" style="width:64px"><button id="xadd">Add</button></div></details>
+<h2>Bunk planner</h2>
+<div class="row"><label>If I skip <input type="date" id="skip" min="2027-01-04" max="2027-05-07"></label></div>
+<div id="plan"></div>
 <h2>Subjects</h2>
 <div class="row"><label>Target % <input id="target" type="number" min="1" max="100" style="width:80px"></label>
 <label><input type="checkbox" id="split"> Separate lecture, tutorial, lab</label>
@@ -22,5 +28,5 @@
 <details><summary>Back up or move to another device</summary><p class="dim">Copy this text to save it. Paste a saved copy here and press Restore.</p><textarea id="bk"></textarea><button id="rs">Restore</button> <span id="msg"></span></details>
 </div>
 </main>
-<script src="app.js?v=2"></script>
+<script src="app.js?v=3"></script>
 </body></html>
