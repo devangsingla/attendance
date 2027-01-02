@@ -147,7 +147,7 @@
     {
       "day": "Thu",
       "time": "15:30",
-      "code": "UES012",
+      "code": "UES102",
       "type": "P",
       "periods": 2,
       "room": "W/SHOP"
@@ -325,7 +325,7 @@
     {
       "day": "Thu",
       "time": "15:30",
-      "code": "UES012",
+      "code": "UES102",
       "type": "P",
       "periods": 2,
       "room": "W/SHOP"
@@ -479,7 +479,7 @@
     {
       "day": "Thu",
       "time": "15:30",
-      "code": "UES012",
+      "code": "UES102",
       "type": "P",
       "periods": 2,
       "room": "W/SHOP"
@@ -665,7 +665,7 @@
     {
       "day": "Thu",
       "time": "15:30",
-      "code": "UES012",
+      "code": "UES102",
       "type": "P",
       "periods": 2,
       "room": "W/SHOP"

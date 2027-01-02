@@ -13,6 +13,9 @@ SHEET = "FIRST YEAR A"
 BATCH_ROW = 6                      # row that holds the batch names
 SLOT_COL, TIME_COL = 2, 4          # "SR NO" and "HOURS" columns
 DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
+# The first-year sheet prints the Manufacturing Processes lab as UES012, which
+# is Engineering Materials (a second-year course). The right code is UES102.
+CORRECTIONS = {"UES012": "UES102"}
 CODE = re.compile(r"^(U[A-Z]{2}\d{3})\s*([LTP])$")
 
 
@@ -78,6 +81,7 @@ def parse(ws, merged, slots, name):
             if not match:
                 continue
             code, kind = match.groups()
+            code = CORRECTIONS.get(code, code)
             start = row if row in slots else row - 1
             if start not in slots:
                 continue
