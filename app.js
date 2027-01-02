@@ -54,7 +54,7 @@ $('target').value=S.target;$('split').checked=S.split;$('hours').checked=S.hours
 function plan(){const out=$('plan');out.textContent='';const day=$('skip').value,today=clock().slice(0,10);
 const say=t=>out.append(el('p',t,'dim'));
 if(!day||day<today)return say('Choose today or a later date.');
-const skipped=classes(day).filter(c=>!mark(day,c));if(!skipped.length)return say('No classes to skip on this date.');
+const skipped=classes(day).filter(c=>!mark(day,c)&&!started(day,c));if(!skipped.length)return say(day===today&&classes(day).length?'No classes left to skip today. Choose a later date.':'No classes to skip on this date.');
 const g=tally();dates().filter(d=>d>=today&&d<day).forEach(d=>classes(d).forEach(c=>{if(!started(d,c)&&!mark(d,c)){g[group(c)].P+=weight(c)}}));
 const miss={};skipped.forEach(c=>miss[group(c)]=(miss[group(c)]||0)+weight(c));
 Object.keys(miss).sort().forEach(n=>{const x=g[n],held=x.P+x.A,after=100*x.P/(held+miss[n]),i=el('div',null,'item');
