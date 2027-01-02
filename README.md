@@ -7,6 +7,9 @@ An attendance tracker for Thapar first-year groups 1X21 to 1X24, Even Sem 2026-2
 ## Why I built it
 To see how many classes I can miss in each subject.
 
+## Attendance rule
+Thapar requires at least 75% attendance in each course, counting lectures, tutorials and practicals together. Falling short means an X grade. See clause 1.3 (iii) of the [Academic Regulations (June 2022)](https://www.thapar.edu/images/pdf/academic_regulations_june2022.pdf).
+
 ## How to use it
 1. Open the app and choose your batch.
 2. Mark each class Present, Absent or Cancelled.
